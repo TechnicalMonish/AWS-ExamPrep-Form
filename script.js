@@ -520,9 +520,10 @@
      ============================================================ */
   function renderSummary(payload) {
     var rows = [
+      // Labels mirror the form fields so the summary reads consistently.
       ["Name", payload.name],
-      ["E-mail", payload.email],
-      ["Builder alias", "@" + payload.alias],
+      ["Email", payload.email],
+      ["Builder Center username", "@" + payload.alias],
       ["Meetup", payload.meetup],
       ["WhatsApp", payload.whatsapp],
       ["Following", payload.follow],
