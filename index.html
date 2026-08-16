@@ -6,9 +6,11 @@
     <meta name="theme-color" content="#0b0426" />
     <meta
       name="description"
-      content="Onboarding form for the AWS Student Builder Group at Mohan Babu University. Register your AWS Builder Center profile and community memberships."
+      content="Registration form for the AWS Student Builder Group at Mohan Babu University. Submit your AWS Builder Center details and confirm your community memberships."
     />
-    <title>AWS Student Builder Group &middot; MBU &mdash; Onboarding</title>
+    <title>
+      Registration &middot; AWS Student Builder Group, Mohan Babu University
+    </title>
 
     <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="assets/logo.svg" />
@@ -54,9 +56,9 @@
         </h1>
         <p class="hero__org">Mohan Babu University</p>
         <p class="hero__lede">
-          Register once to get on the Roster. We use this to verify your AWS
-          Builder Center profile and keep you in the loop on free Vouchers, Challenges,
-          Credits, and Swag Drops.
+          Complete this form once to register. Your details are used to verify
+          your AWS Builder Center profile and to inform you about free exam
+          vouchers, challenges, credits, and merchandise.
         </p>
       </header>
 
@@ -66,7 +68,7 @@
         <div class="card__head">
           <h2 class="card__title" id="form-heading">Builder Registration</h2>
           <p class="card__subtitle">
-            All fields are required. Takes about a minute.
+            All fields are required. This form takes about a minute to complete.
           </p>
         </div>
 
@@ -116,11 +118,12 @@
 
             <div class="field">
               <label class="field__label" for="email"
-                >E-mail
+                >Email address
                 <span class="field__req" aria-hidden="true">*</span></label
               >
               <p class="field__hint" id="email-hint">
-                Use the same address you signed up to AWS Builder Center with.
+                Use the same email address that you used to create your AWS
+                Builder Center account.
               </p>
               <div class="field__control">
                 <input
@@ -146,11 +149,12 @@
 
             <div class="field">
               <label class="field__label" for="alias"
-                >Builder Center alias
+                >Builder Center username
                 <span class="field__req" aria-hidden="true">*</span></label
               >
               <p class="field__hint" id="alias-hint">
-                Your AWS Builder Center username, without the <code>@</code>.
+                Enter your AWS Builder Center username without the
+                <code>@</code> symbol.
               </p>
               <div class="field__control field__control--affix">
                 <span class="field__affix" aria-hidden="true">@</span>
@@ -187,7 +191,7 @@
               <legend class="quest__legend">
                 <span class="quest__index" aria-hidden="true">01</span>
                 <span class="quest__text"
-                  >Did you join the AWS SBG at MBU Meetup?
+                  >Have you joined the AWS SBG at MBU Meetup group?
                   <span class="field__req" aria-hidden="true">*</span></span
                 >
               </legend>
@@ -255,7 +259,7 @@
               <legend class="quest__legend">
                 <span class="quest__index" aria-hidden="true">02</span>
                 <span class="quest__text"
-                  >Did you join the WhatsApp community?
+                  >Have you joined the WhatsApp community?
                   <span class="field__req" aria-hidden="true">*</span></span
                 >
               </legend>
@@ -265,7 +269,7 @@
                   href="https://chat.whatsapp.com/IoDMz68gTyr4SxKOleZ8Z8?s=cl&amp;p=i&amp;ilr=2"
                   target="_blank"
                   rel="noopener noreferrer"
-                  >Open the WhatsApp invite<svg
+                  >Open the WhatsApp invitation<svg
                     class="quest__link-icon"
                     viewBox="0 0 16 16"
                     width="13"
@@ -325,7 +329,7 @@
               <legend class="quest__legend">
                 <span class="quest__index" aria-hidden="true">03</span>
                 <span class="quest__text"
-                  >Did you follow G Monish Reddy (<span class="quest__handle"
+                  >Have you followed G Monish Reddy (<span class="quest__handle"
                     >@technicalmonish</span
                   >) on Builder Center?
                   <span class="field__req" aria-hidden="true">*</span></span
@@ -344,7 +348,8 @@
                       d="M8 1.8 9.9 5.7l4.3.6-3.1 3 .75 4.3L8 11.6l-3.85 2 .75-4.3-3.1-3 4.3-.6z"
                       fill="currentColor"
                     /></svg
-                  >Follow to get updates on free AWS Challenges and Swags :)
+                  >Following this profile ensures that you receive updates about
+                  free AWS challenges and merchandise.
                 </p>
                 <a
                   class="quest__link"
@@ -429,8 +434,8 @@
               </svg>
             </button>
             <p class="form__disclaimer">
-              Your details are stored in the Group's Private Sheet.
-              Nothing is Shared Publicly.
+              Your details are stored in the group's private spreadsheet and are
+              not shared publicly.
             </p>
           </div>
 
@@ -472,10 +477,11 @@
               />
             </svg>
           </div>
-          <h2 class="done__title">You're on the Roster</h2>
+          <h2 class="done__title">Registration Complete</h2>
           <p class="done__text" id="success-text">
-            Thanks for registering. Keep an eye on the WhatsApp Community for
-            Challenge Announcements and Swag drops.
+            Thank you for registering. Your details have been recorded.
+            Announcements about challenges and merchandise will be shared in the
+            WhatsApp community.
           </p>
           <dl class="done__summary" id="success-summary"></dl>
           <button type="button" class="btn btn--ghost" id="reset-btn">
@@ -486,7 +492,7 @@
 
       <footer class="foot">
         <p class="foot__line">
-          Have more queries? Reach me on
+          If you have any questions, please contact me on
           <a
             class="foot__link"
             href="https://www.linkedin.com/in/technicalmonish/"
@@ -511,6 +517,9 @@
         </p>
       </footer>
     </main>
+
+    <!-- Celebration layer, drawn only after a successful submission -->
+    <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
 
     <script src="config.js"></script>
     <script src="script.js"></script>
